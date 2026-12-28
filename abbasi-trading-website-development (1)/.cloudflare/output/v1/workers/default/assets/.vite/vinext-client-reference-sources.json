@@ -1,9 +1,0 @@
-{
-  "src/components/SortSelect.tsx": "_next/static/chunks/BszuO-rT.js",
-  "src/components/ShareButtons.tsx": "_next/static/chunks/CBCQTKD9.js",
-  "src/components/ProductGallery.tsx": "_next/static/chunks/CWSbQKaI.js",
-  "src/components/HeroVisual.tsx": "_next/static/chunks/Cg9M49pS.js",
-  "src/components/InquiryForm.tsx": "_next/static/chunks/CgMzcN4x.js",
-  "node_modules/vinext/dist/shims/layout-segment-context.js": "_next/static/chunks/DcfgMAYj.js",
-  "src/components/Reveal.tsx": "_next/static/chunks/nbsAUWHG.js"
-}

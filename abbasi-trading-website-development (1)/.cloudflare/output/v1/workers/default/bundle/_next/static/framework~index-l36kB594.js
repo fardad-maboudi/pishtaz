@@ -1,2 +1,0 @@
-import{t}from"./rolldown-runtime-3_BB9ymo.js";import{n}from"./framework~index~page~page~page~error~not-found~loading~page~page~page~page~layout~page~page~ksik8ouh-C7onvgNa.js";var e=t((t=>{t.prerender=n().prerender}));export{e as t};
-//# sourceMappingURL=framework~index-l36kB594.js.map

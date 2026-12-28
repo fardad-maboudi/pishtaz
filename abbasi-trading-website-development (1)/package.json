@@ -10,8 +10,8 @@
     "build:vinext": "vite build",
     "start:vinext": "vite preview",
     "deploy:vinext": "vinext-cloudflare deploy",
-    "deploy": "vinext-cloudflare deploy",
-    "cf:typegen": "cf workers types",
+    "deploy": "vite build && wrangler deploy",
+    "cf:typegen": "wrangler types",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
@@ -28,7 +28,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^2.2.3",
+    "@cloudflare/vite-plugin": "^1.72.4",
     "@tailwindcss/postcss": "4.1.17",
     "@types/node": "22.19.15",
     "@types/pg": "8.18.0",
@@ -36,7 +36,6 @@
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "^6.0.0",
     "@vitejs/plugin-rsc": "^0.5.37",
-    "cf": "latest",
     "drizzle-kit": "0.31.10",
     "eslint": "9.39.4",
     "eslint-config-next": "16.4.6",

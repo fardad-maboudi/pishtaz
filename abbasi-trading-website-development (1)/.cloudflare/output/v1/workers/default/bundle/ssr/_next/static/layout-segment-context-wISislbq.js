@@ -1,2 +1,0 @@
-import{r}from"./rolldown-runtime-BLXQ4ufn.js";import{nt as t,ot as n}from"../../index.js";var e=r(n(),1),i=new Map;function a({providerId:r,segmentMap:n,children:a}){let o=e.useRef(null),s=t(),c=function(r,t){return r?{...r,...t}:t}(o.current??(r?i.get(r)??null:null),n);return e.useEffect(()=>{o.current=c,r&&i.set(r,c)},[c,r]),s?e.createElement(s.Provider,{value:c},a):a}export{a as LayoutSegmentProvider};
-//# sourceMappingURL=layout-segment-context-wISislbq.js.map

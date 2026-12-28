@@ -1,2 +1,0 @@
-import{t}from"./request-context-C9x8-Ekb.js";function e(){}function n(n,r){return(typeof r?.waitUntil==`function`?r:t())?.waitUntil?.(n.then(e,e)),function(t){let e=Promise;if(typeof e.withResolvers!=`function`)return t;let n=e.withResolvers();return t.then(n.resolve,n.reject),n.promise}(n)}var r=Symbol.for(`vinext.shareIsolatePromise`);globalThis[r]??=n;function i(t){return typeof t==`object`&&!!t&&!Array.isArray(t)}export{n,i as t};
-//# sourceMappingURL=record-CMc86B0_.js.map

@@ -1,2 +1,0 @@
-import{y as e}from"./data-B0dUGp1h.js";var t=`force-dynamic`;async function n(t){let n=new URL(t.url).searchParams.get(`q`)?.trim()??``;if(n.length<2)return Response.json({products:[],categories:[],brands:[]});try{return Response.json(await e(n.slice(0,60)))}catch{return Response.json({products:[],categories:[],brands:[]},{status:500})}}export{n as GET,t as dynamic};
-//# sourceMappingURL=route-DqP5i1uV.js.map
