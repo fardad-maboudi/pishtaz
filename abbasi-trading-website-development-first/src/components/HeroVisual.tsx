@@ -30,30 +30,30 @@ export default function HeroVisual() {
       <div className="absolute -start-6 -top-6 hidden h-[88%] w-[78%] rounded-[36px] bg-brand-tint sm:block" />
       <div className="absolute -bottom-5 -start-5 hidden size-40 blueprint rounded-3xl border border-brand/10 sm:block" />
 
-      <div className="relative aspect-[4/3] overflow-hidden rounded-[28px] border border-white bg-bg-alt shadow-[0_40px_80px_-40px_rgba(32,42,53,0.45)] sm:aspect-[5/5]">
+      <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white bg-bg-alt shadow-[0_32px_64px_-36px_rgba(32,42,53,0.45)] sm:aspect-[5/5] sm:rounded-[28px] lg:shadow-[0_40px_80px_-40px_rgba(32,42,53,0.45)]">
         {SLIDES.map((s, idx) => (
           <img
             key={s.src}
             src={s.src}
             alt={s.alt}
             fetchPriority={idx === 0 ? "high" : "auto"}
-            className={`absolute inset-0 size-full object-cover transition-all duration-[1400ms] ease-out ${
-              idx === i ? "scale-100 opacity-100" : "scale-110 opacity-0"
+            className={`absolute inset-0 size-full object-cover transition-[opacity,transform] duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] lg:duration-[1400ms] lg:ease-out ${
+              idx === i ? "scale-100 opacity-100" : "scale-[1.03] opacity-0 lg:scale-110"
             }`}
           />
         ))}
-        <div className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 bg-gradient-to-t from-white/90 via-white/50 to-transparent p-4 pt-14">
-          <div className="flex gap-1.5" role="tablist" aria-label="تصاویر حوزه‌های فعالیت">
+        <div className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-2 bg-gradient-to-t from-black/45 via-black/15 to-transparent p-3 pt-12 sm:gap-3 sm:from-white/90 sm:via-white/50 sm:p-4 sm:pt-14">
+          <div className="no-scrollbar flex gap-1.5 overflow-x-auto" role="tablist" aria-label="تصاویر حوزه‌های فعالیت">
             {SLIDES.map((s, idx) => (
               <button
                 key={s.label}
                 role="tab"
                 aria-selected={idx === i}
                 onClick={() => setI(idx)}
-                className={`rounded-full px-3 py-1.5 text-xs font-bold transition ${
+                className={`shrink-0 rounded-full px-3 py-1.5 text-[11px] font-bold transition-[background-color,color,transform] duration-150 ease-out active:scale-[0.96] sm:text-xs ${
                   idx === i
                     ? "bg-brand text-white shadow-md"
-                    : "bg-white/90 text-ink-soft hover:text-brand"
+                    : "bg-white/95 text-ink hover:text-brand sm:bg-white/90 sm:text-ink-soft"
                 }`}
               >
                 {s.label}
@@ -73,9 +73,9 @@ export default function HeroVisual() {
       </div>
 
       {/* experience badge */}
-      <div className="absolute -top-4 end-4 rounded-2xl border border-line bg-white px-5 py-3 shadow-[0_20px_40px_-20px_rgba(32,42,53,0.35)] sm:-end-4">
-        <p className="text-3xl font-black leading-none text-brand">۲۰+</p>
-        <p className="mt-1 text-xs font-bold text-ink-soft">سال تجربه تخصصی</p>
+      <div className="absolute -top-3 end-3 rounded-2xl border border-line bg-white px-3.5 py-2 shadow-[0_16px_32px_-18px_rgba(32,42,53,0.35)] sm:-top-4 sm:-end-4 sm:px-5 sm:py-3">
+        <p className="text-2xl font-black leading-none tabular-nums text-brand sm:text-3xl">۲۰+</p>
+        <p className="mt-0.5 text-[11px] font-bold text-ink-soft sm:mt-1 sm:text-xs">سال تجربه تخصصی</p>
       </div>
     </div>
   );

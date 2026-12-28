@@ -9,8 +9,8 @@ import { toFa } from "@/lib/utils";
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <span className="mb-4 inline-flex items-center gap-3 text-[13px] font-bold tracking-wide text-brand">
-      <span className="h-px w-8 bg-brand" />
+    <span className="mb-3 inline-flex items-center gap-2.5 text-[12.5px] font-bold tracking-wide text-brand sm:mb-4 sm:gap-3 sm:text-[13px]">
+      <span className="h-px w-6 bg-brand sm:w-8" />
       {children}
     </span>
   );
@@ -32,10 +32,10 @@ export function SectionHeading({
   return (
     <div className={`${align === "center" ? "mx-auto text-center" : ""} max-w-3xl ${className}`}>
       {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
-      <h2 className="text-[28px] font-black leading-[1.5] text-ink sm:text-4xl lg:text-[42px] lg:leading-[1.45]">
+      <h2 className="text-[24px] font-black leading-[1.45] text-ink [text-wrap:balance] sm:text-4xl sm:leading-[1.5] lg:text-[42px] lg:leading-[1.45]">
         {title}
       </h2>
-      {text && <p className="mt-5 text-base leading-8 text-ink-soft sm:text-lg sm:leading-9">{text}</p>}
+      {text && <p className="mt-3.5 text-[14.5px] leading-8 text-ink-soft sm:mt-5 sm:text-lg sm:leading-9">{text}</p>}
     </div>
   );
 }
@@ -152,13 +152,13 @@ export function ButtonLink({
   external?: boolean;
 }) {
   const base =
-    "group inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 text-[15px] font-bold transition-all duration-300";
+    "group inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 text-[15px] font-bold transition-[transform,background-color,border-color,color,box-shadow] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.97]";
   const styles = {
     primary:
-      "bg-brand text-white shadow-[0_12px_26px_-12px_rgba(40,104,215,0.9)] hover:-translate-y-0.5 hover:bg-brand-dark",
+      "bg-brand text-white shadow-[0_12px_26px_-12px_rgba(40,104,215,0.9)] hover:bg-brand-dark [@media(hover:hover)]:hover:-translate-y-0.5",
     secondary:
-      "border border-line bg-white text-ink hover:-translate-y-0.5 hover:border-brand hover:text-brand",
-    ghost: "text-brand hover:gap-3",
+      "border border-line bg-white text-ink hover:border-brand hover:text-brand [@media(hover:hover)]:hover:-translate-y-0.5",
+    ghost: "text-brand transition-[color,opacity] duration-200 hover:opacity-80",
   }[variant];
   const cls = `${base} ${styles} ${className}`;
   if (external || href.startsWith("tel:"))
@@ -177,7 +177,7 @@ export function ButtonLink({
 export function ProductCard({ p }: { p: ProductRow }) {
   const second = p.images[1];
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-[0_24px_40px_-24px_rgba(40,104,215,0.35)]">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition-[transform,border-color,box-shadow] duration-250 ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.99] [@media(hover:hover)]:hover:-translate-y-1 hover:border-brand/40 hover:shadow-[0_24px_40px_-24px_rgba(40,104,215,0.35)]">
       <Link
         href={`/products/${p.slug}`}
         className="relative block aspect-[4/3] overflow-hidden bg-bg-alt"
@@ -188,8 +188,8 @@ export function ProductCard({ p }: { p: ProductRow }) {
           src={p.images[0]}
           alt=""
           loading="lazy"
-          className={`absolute inset-0 size-full object-cover transition duration-700 ${
-            second ? "group-hover:opacity-0" : "group-hover:scale-105"
+          className={`absolute inset-0 size-full object-cover transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] ${
+            second ? "[@media(hover:hover)]:group-hover:opacity-0" : "[@media(hover:hover)]:group-hover:scale-105"
           }`}
         />
         {second && (
@@ -197,39 +197,39 @@ export function ProductCard({ p }: { p: ProductRow }) {
             src={second}
             alt=""
             loading="lazy"
-            className="absolute inset-0 size-full scale-105 object-cover opacity-0 transition duration-700 group-hover:scale-100 group-hover:opacity-100"
+            className="absolute inset-0 size-full scale-[1.03] object-cover opacity-0 transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] [@media(hover:hover)]:group-hover:scale-100 [@media(hover:hover)]:group-hover:opacity-100"
           />
         )}
         <span className="absolute start-3 top-3 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold text-brand shadow-sm">
           {p.categoryTitle}
         </span>
       </Link>
-      <div className="flex flex-1 flex-col p-5">
-        <div className="mb-2 flex items-center gap-2 text-xs text-ink-soft">
+      <div className="flex flex-1 flex-col p-4 sm:p-5">
+        <div className="mb-1.5 flex items-center gap-2 text-xs text-ink-soft">
           <span className="font-bold text-ink-soft">
             {p.brandName ? `برند: ${p.brandName}` : p.groupTitle}
           </span>
         </div>
-        <h3 className="mb-2 line-clamp-2 min-h-[3.4rem] text-[16px] font-extrabold leading-[1.75] text-ink">
-          <Link href={`/products/${p.slug}`} className="transition hover:text-brand">
+        <h3 className="mb-1.5 line-clamp-2 min-h-[3.2rem] text-[15.5px] font-extrabold leading-[1.7] text-ink sm:text-[16px] sm:leading-[1.75]">
+          <Link href={`/products/${p.slug}`} className="transition-colors duration-200 hover:text-brand">
             {p.name}
           </Link>
         </h3>
-        <p className="mb-4 line-clamp-2 text-[13.5px] leading-7 text-ink-soft">{p.summary}</p>
+        <p className="mb-3 line-clamp-2 text-[13px] leading-7 text-ink-soft sm:mb-4 sm:text-[13.5px]">{p.summary}</p>
         <div className="mt-auto">
-          <p className="mb-3 text-sm font-bold text-ink">
+          <p className="mb-2.5 text-sm font-bold text-ink sm:mb-3">
             {p.price ? `${toFa(p.price.toLocaleString("en-US"))} تومان` : "استعلام قیمت"}
           </p>
           <div className="flex gap-2">
             <Link
               href={`/products/${p.slug}`}
-              className="inline-flex h-10 flex-1 items-center justify-center rounded-lg bg-brand text-[13px] font-bold text-white transition hover:bg-brand-dark"
+              className="inline-flex h-10 flex-1 items-center justify-center rounded-lg bg-brand text-[13px] font-bold text-white transition-[transform,background-color] duration-150 ease-out hover:bg-brand-dark active:scale-[0.97]"
             >
               مشاهده محصول
             </Link>
             <Link
               href={`/products/${p.slug}#inquiry`}
-              className="inline-flex h-10 flex-1 items-center justify-center rounded-lg border border-line text-[13px] font-bold text-ink transition hover:border-brand hover:text-brand"
+              className="inline-flex h-10 flex-1 items-center justify-center rounded-lg border border-line text-[13px] font-bold text-ink transition-[transform,border-color,color] duration-150 ease-out hover:border-brand hover:text-brand active:scale-[0.97]"
             >
               استعلام قیمت
             </Link>
