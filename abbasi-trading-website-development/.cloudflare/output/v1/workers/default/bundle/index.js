@@ -1,1 +1,0 @@
-export{t as default}from"./_next/static/worker-entry-CCgHsq8S.js";
