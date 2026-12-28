@@ -1,0 +1,2 @@
+import{t}from"./als-registry-DBPeBibx.js";var e=t(`vinext.workStoreScope.als`);function n(t){return e.run(!0,t)}function r(t){return e.run(!1,t)}export{r as n,n as t};
+//# sourceMappingURL=work-store-scope-2i0heM4n.js.map

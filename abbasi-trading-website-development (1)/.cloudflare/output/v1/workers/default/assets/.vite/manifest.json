@@ -1,0 +1,182 @@
+{
+  "_BCXzA2ET.js": {
+    "file": "_next/static/chunks/BCXzA2ET.js",
+    "name": "createLucideIcon",
+    "imports": [
+      "_D1LBcbs1.js",
+      "_CmhovTUl.js"
+    ]
+  },
+  "_CLbO7gwD.js": {
+    "file": "_next/static/chunks/CLbO7gwD.js",
+    "name": "site",
+    "imports": [
+      "_BCXzA2ET.js"
+    ]
+  },
+  "_CmhovTUl.js": {
+    "file": "_next/static/chunks/CmhovTUl.js",
+    "name": "framework",
+    "imports": [
+      "_D1LBcbs1.js"
+    ]
+  },
+  "_D1LBcbs1.js": {
+    "file": "_next/static/chunks/D1LBcbs1.js",
+    "name": "rolldown-runtime"
+  },
+  "_QMyIXK1P.js": {
+    "file": "_next/static/chunks/QMyIXK1P.js",
+    "name": "vinext",
+    "imports": [
+      "_D1LBcbs1.js",
+      "_CmhovTUl.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js": {
+    "file": "_next/static/chunks/BmnSrpmd.js",
+    "name": "hybrid-client-route-owner",
+    "src": "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_QMyIXK1P.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "_next/static/chunks/DFU4wLbV.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_CmhovTUl.js",
+      "_QMyIXK1P.js"
+    ],
+    "dynamicImports": [
+      "virtual:vinext-app-route-manifest"
+    ]
+  },
+  "virtual:vinext-app-route-manifest": {
+    "file": "_next/static/chunks/CJSDpNcz.js",
+    "name": "_virtual_vinext-app-route-manifest",
+    "src": "virtual:vinext-app-route-manifest",
+    "isDynamicEntry": true
+  },
+  "virtual:vinext-client-reference-chunks": {
+    "file": "_next/static/chunks/Dz-Lc85j.js",
+    "name": "_virtual_vinext-client-reference-chunks",
+    "src": "virtual:vinext-client-reference-chunks",
+    "isEntry": true,
+    "imports": [
+      "_QMyIXK1P.js"
+    ],
+    "dynamicImports": [
+      "virtual:vinext-client-reference-group-497a431c2c",
+      "virtual:vinext-client-reference-module/126bca31a0ce/ProductGallery",
+      "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context",
+      "virtual:vinext-client-reference-module/4df924068050/InquiryForm",
+      "virtual:vinext-client-reference-module/67ad7f51bbd1/Reveal",
+      "virtual:vinext-client-reference-module/989e42f4e2cb/SortSelect",
+      "virtual:vinext-client-reference-module/ade4caf5f326/ShareButtons",
+      "virtual:vinext-client-reference-module/daa6f33d1277/HeroVisual"
+    ]
+  },
+  "virtual:vinext-client-reference-group-497a431c2c": {
+    "file": "_next/static/chunks/CKhdECuA.js",
+    "name": "_virtual_vinext-client-reference-group-497a431c2c",
+    "src": "virtual:vinext-client-reference-group-497a431c2c",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_QMyIXK1P.js",
+      "_BCXzA2ET.js",
+      "_CmhovTUl.js",
+      "_CLbO7gwD.js"
+    ],
+    "dynamicImports": [
+      "_QMyIXK1P.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/126bca31a0ce/ProductGallery": {
+    "file": "_next/static/chunks/CWSbQKaI.js",
+    "name": "ProductGallery",
+    "src": "virtual:vinext-client-reference-module/126bca31a0ce/ProductGallery",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_QMyIXK1P.js",
+      "_CmhovTUl.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context": {
+    "file": "_next/static/chunks/DcfgMAYj.js",
+    "name": "layout-segment-context",
+    "src": "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_QMyIXK1P.js",
+      "_CmhovTUl.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/4df924068050/InquiryForm": {
+    "file": "_next/static/chunks/CgMzcN4x.js",
+    "name": "InquiryForm",
+    "src": "virtual:vinext-client-reference-module/4df924068050/InquiryForm",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_QMyIXK1P.js",
+      "_CmhovTUl.js",
+      "_BCXzA2ET.js",
+      "_CLbO7gwD.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/67ad7f51bbd1/Reveal": {
+    "file": "_next/static/chunks/nbsAUWHG.js",
+    "name": "Reveal",
+    "src": "virtual:vinext-client-reference-module/67ad7f51bbd1/Reveal",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_QMyIXK1P.js",
+      "_CmhovTUl.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/989e42f4e2cb/SortSelect": {
+    "file": "_next/static/chunks/BszuO-rT.js",
+    "name": "SortSelect",
+    "src": "virtual:vinext-client-reference-module/989e42f4e2cb/SortSelect",
+    "isDynamicEntry": true,
+    "imports": [
+      "_QMyIXK1P.js",
+      "_CmhovTUl.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/ade4caf5f326/ShareButtons": {
+    "file": "_next/static/chunks/CBCQTKD9.js",
+    "name": "ShareButtons",
+    "src": "virtual:vinext-client-reference-module/ade4caf5f326/ShareButtons",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_QMyIXK1P.js",
+      "_CmhovTUl.js",
+      "_BCXzA2ET.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/daa6f33d1277/HeroVisual": {
+    "file": "_next/static/chunks/Cg9M49pS.js",
+    "name": "HeroVisual",
+    "src": "virtual:vinext-client-reference-module/daa6f33d1277/HeroVisual",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_QMyIXK1P.js",
+      "_CmhovTUl.js"
+    ]
+  }
+}

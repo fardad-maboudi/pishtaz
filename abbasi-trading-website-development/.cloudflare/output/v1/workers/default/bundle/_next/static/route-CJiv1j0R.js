@@ -1,0 +1,2 @@
+import{_ as e,t}from"./db-CGA9illr.js";var n=`force-dynamic`;async function r(){try{return await t.execute(e`select 1`),Response.json({ok:!0})}catch{return Response.json({ok:!1},{status:500})}}export{r as GET,n as dynamic};
+//# sourceMappingURL=route-CJiv1j0R.js.map

@@ -1,0 +1,2 @@
+import{w as e,x as t}from"../../index.js";import{i}from"./link-BGaOz5YB.js";import"./app-router-navigation-MntPpr9_.js";new Map([...new Map([[`TRACE`,`VINEXT-FORBIDDEN-TRACE`],[`TRACK`,`VINEXT-FORBIDDEN-TRACK`],[`CONNECT`,`VINEXT-FORBIDDEN-CONNECT`]])].map(([e,t])=>[t,e])),new URL(`http://vinext.invalid/`),[...t,...e];function r(e,t){return e=i(e),null}function n(e,t){return null}export{r as resolveHybridClientRewriteHref,n as resolveHybridClientRouteOwner};
+//# sourceMappingURL=hybrid-client-route-owner-D0TTsBj5.js.map

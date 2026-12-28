@@ -1,0 +1,2 @@
+import{t}from"./rolldown-runtime-BLXQ4ufn.js";import{it as e}from"../../index.js";var n=t((t=>{var n=e();t.version=n.version,t.prerender=n.prerender,t.resumeAndPrerender=n.resumeAndPrerender}));export default n();
+//# sourceMappingURL=static.edge-GMnF4JFj.js.map

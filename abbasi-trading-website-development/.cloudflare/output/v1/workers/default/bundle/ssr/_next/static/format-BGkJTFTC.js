@@ -1,0 +1,2 @@
+var e=[`۰`,`۱`,`۲`,`۳`,`۴`,`۵`,`۶`,`۷`,`۸`,`۹`];function t(t){return String(t).replace(/\d/g,t=>e[Number(t)])}var n=t(`09116532415`),r=`tel:+989116532415`;export{r as n,t as r,n as t};
+//# sourceMappingURL=format-BGkJTFTC.js.map

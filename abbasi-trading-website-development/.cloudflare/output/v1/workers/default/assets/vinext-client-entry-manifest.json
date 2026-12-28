@@ -1,0 +1,76 @@
+{
+  "appBrowserRuntime": "_next/static/chunks/C8ONbjpN.js",
+  "appBrowserEntry": "_next/static/chunks/C8ONbjpN.js",
+  "appRouteManifest": "_next/static/chunks/CJSDpNcz.js",
+  "appClientReferenceChunks": {
+    "references": {
+      "ccd30650ae2a": 0,
+      "15c18cfaeeff": 1,
+      "e2ac84173d40": 2,
+      "67ad7f51bbd1": 3,
+      "126bca31a0ce": 4,
+      "940a5ae8f5fb": 5,
+      "c2747888630f": 5,
+      "782fd804d300": 5,
+      "1dca09681b58": 6,
+      "4df924068050": 7
+    },
+    "modules": [
+      {
+        "file": "_next/static/chunks/BGOmU8wT.js",
+        "imports": [
+          "_next/static/chunks/C4lTSOyg.js"
+        ],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/Ba20vbF4.js",
+        "imports": [],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/Bg6OSYTY.js",
+        "imports": [
+          "_next/static/chunks/C4lTSOyg.js",
+          "_next/static/chunks/DrvWnwH0.js"
+        ],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/CcTHgubq.js",
+        "imports": [],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/DUjGQVGZ.js",
+        "imports": [
+          "_next/static/chunks/CH-ZLoHp.js"
+        ],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/DVwTWK95.js",
+        "imports": [
+          "_next/static/chunks/C4lTSOyg.js",
+          "_next/static/chunks/DrvWnwH0.js"
+        ],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/DkCmQqUY.js",
+        "imports": [
+          "_next/static/chunks/CH-ZLoHp.js"
+        ],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/DvIOQOaV.js",
+        "imports": [
+          "_next/static/chunks/C4lTSOyg.js",
+          "_next/static/chunks/DrvWnwH0.js"
+        ],
+        "css": []
+      }
+    ]
+  }
+}
