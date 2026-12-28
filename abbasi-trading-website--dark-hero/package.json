@@ -7,12 +7,14 @@
     "dev:vinext": "vite dev",
     "build": "vite build",
     "build:next": "next build",
-    "preview": "vite build && wrangler dev",
-    "deploy": "vite build && wrangler deploy",
-    "cf:typegen": "wrangler types",
+    "deploy": "vinext-cloudflare deploy",
+    "cf:typegen": "cf workers types",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build:vinext": "vite build",
+    "start:vinext": "vite preview",
+    "deploy:vinext": "vinext-cloudflare deploy"
   },
   "dependencies": {
     "dotenv": "17.3.1",
@@ -22,7 +24,8 @@
     "next": "16.4.6",
     "pg": "8.20.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "@vinext/cloudflare": "latest"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.2.3",
@@ -42,6 +45,7 @@
     "typescript": "5.9.3",
     "vinext": "^1.4.9",
     "vite": "^8.4.6",
-    "wrangler": "^4.177.0"
+    "wrangler": "^4.177.0",
+    "cf": "latest"
   }
 }
