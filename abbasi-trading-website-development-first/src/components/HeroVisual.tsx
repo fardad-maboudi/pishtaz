@@ -30,7 +30,7 @@ export default function HeroVisual() {
       <div className="absolute -start-6 -top-6 hidden h-[88%] w-[78%] rounded-[36px] bg-brand-tint sm:block" />
       <div className="absolute -bottom-5 -start-5 hidden size-40 blueprint rounded-3xl border border-brand/10 sm:block" />
 
-      <div className="relative aspect-[5/5.4] overflow-hidden rounded-[28px] border border-white bg-bg-alt shadow-[0_40px_80px_-40px_rgba(32,42,53,0.45)] sm:aspect-[5/5]">
+      <div className="relative aspect-[4/3] overflow-hidden rounded-[28px] border border-white bg-bg-alt shadow-[0_40px_80px_-40px_rgba(32,42,53,0.45)] sm:aspect-[5/5]">
         {SLIDES.map((s, idx) => (
           <img
             key={s.src}

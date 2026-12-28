@@ -51,8 +51,8 @@ export default async function HomePage() {
       {/* ============ HERO ============ */}
       <section className="relative overflow-hidden bg-gradient-to-b from-white via-bg to-bg">
         <div className="blueprint pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_70%_20%,black,transparent_70%)]" />
-        <Container className="relative grid items-center gap-16 pb-24 pt-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:pb-28 lg:pt-16">
-          <div>
+        <Container className="relative grid items-center gap-8 pb-24 pt-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-x-12 lg:gap-y-0 lg:pb-28 lg:pt-16">
+          <div className="lg:col-start-1 lg:row-start-1 lg:self-end">
             <span
               className="animate-rise mb-6 inline-flex items-center gap-2.5 rounded-full border border-brand/20 bg-white px-4 py-1.5 text-[13px] font-bold text-brand"
             >
@@ -78,8 +78,18 @@ export default async function HomePage() {
               </span>{" "}
               از انتظار
             </h1>
+          </div>
+
+          <div
+            className="animate-rise px-1 sm:px-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:px-0"
+            style={{ animationDelay: "200ms" }}
+          >
+            <HeroVisual />
+          </div>
+
+          <div className="lg:col-start-1 lg:row-start-2 lg:self-start">
             <p
-              className="animate-rise mt-7 max-w-xl text-base leading-9 text-ink-soft sm:text-lg"
+              className="animate-rise max-w-xl text-base leading-9 text-ink-soft sm:text-lg lg:mt-7"
               style={{ animationDelay: "240ms" }}
             >
               تأمین تخصصی تجهیزات تعمیرگاهی، ماشین‌آلات نظافت صنعتی و محصولات حرفه‌ای
@@ -117,10 +127,6 @@ export default async function HomePage() {
                 </span>
               </Link>
             </div>
-          </div>
-
-          <div className="animate-rise px-2 sm:px-6 lg:px-0" style={{ animationDelay: "200ms" }}>
-            <HeroVisual />
           </div>
         </Container>
       </section>
