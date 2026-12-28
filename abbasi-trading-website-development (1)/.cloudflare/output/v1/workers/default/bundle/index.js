@@ -1,1 +1,1 @@
-export{t as default}from"./_next/static/worker-entry-ClnTuOM1.js";
+export{t as default}from"./_next/static/worker-entry-B92JbeXm.js";
